@@ -1,0 +1,5 @@
+{
+  "name": "Shift Extractor AI",
+  "description": "Upload a photo or PDF of a monthly shift schedule, provide a name, and this app will use AI to extract, organize, and display that person's shifts in a table and calendar format.",
+  "requestFramePermissions": []
+}
